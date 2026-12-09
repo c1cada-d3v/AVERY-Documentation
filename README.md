@@ -9,3 +9,4 @@ It took roughly two years to complete him working on and off during the school y
 
 Consider this page is an old project breakdown and includes more detailed documentation on the technologies I used to make him. This was a low-code project due to the Pololu Maestro's servo control software. Thank you.
 
+![Smug Avery](Images/Smug_Side_Eye.jpeg)
