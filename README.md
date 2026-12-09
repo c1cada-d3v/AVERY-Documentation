@@ -3,13 +3,18 @@ Avery is a humanoid animatronic designed to sing and gesture to an audience. He 
 
 He takes inspiration from 1979-era Chuck E. Cheese cyberamic animatronics, the Rock-A-Fire Explosion, and Steve Koci's book "The Ultimate Guide To Do-It-Yourself Animatronics". 
 
-This project began when I was about sixteen years old. Avery was not intended to be my high school senior engineering project, but I adopted him as such after his prototype was built.
+This project began in 2021. Avery was not intended to be my high school senior engineering project, but I adopted him as such after his prototype was built. It took roughly two years to complete him working on and off during the school year, and there is so much I wish I could have gone back and added. His final version was "finished" in Spring of 2023 in time for my presentation. 
 
-It took roughly two years to complete him working on and off during the school year, and there is so much I wish I could have gone back and added. His final version was "finished" in Spring of 2023 in time for my presentation. He has been worked on since then for minor touch-ups.
+He has been worked on since then for minor touch-ups, along with smaller animatronics I've built since.
 
 Consider this page is an old project breakdown and includes more detailed documentation on the technologies I used to make him. This was a low-code project due to the Pololu Maestro's servo control software. Thank you.
 
-![Smug Avery](Images/Smug_Side_Eye.jpeg)
+![Avery looks smug...](Images/Smug_Side_Eye.jpeg)
+
+# Electrical Architecture
+The following diagram illustrates AVERY's electrical system:
+
+![The Brain(s)](Electrical%20Diagram/Block_Diagram/AVERY_Electrical.jpg)
 
 # COMMUNITY-ONLY PROJECT NOTICE
 License: CC BY-NC-SA 4.0
