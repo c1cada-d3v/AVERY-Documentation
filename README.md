@@ -9,7 +9,7 @@ He has been worked on since then for minor touch-ups, along with smaller animatr
 
 Consider this page is an old project breakdown and includes more detailed documentation on the technologies I used to make him. This was a low-code project due to the Pololu Maestro's servo control software. Thank you.
 
-![Avery looks smug...](Images/Smug_Side_Eye.jpeg)
+![Avery looks smug...](Images/Smug_Side_Eye_23.jpeg)
 
 # Electrical Architecture
 The following diagram illustrates AVERY's electrical system:
