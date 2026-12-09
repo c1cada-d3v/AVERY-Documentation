@@ -14,7 +14,7 @@ Consider this page is an old project breakdown and includes more detailed docume
 # Electrical Architecture
 The following diagram illustrates AVERY's electrical system:
 
-![The Brain(s)](Electrical%20Diagram/Block_Diagram/AVERY_Electrical.jpg)
+![The Brain(s)](Electrical%20Diagram/Block_Diagram%20(File%20Types)/AVERY_Electrical.jpg)
 
 # COMMUNITY-ONLY PROJECT NOTICE
 License: CC BY-NC-SA 4.0
