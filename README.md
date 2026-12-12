@@ -16,7 +16,5 @@ The following diagram illustrates AVERY's electrical system:
 
 ![The Brain(s)](Electrical%20Diagram/Block_Diagram%20(File%20Types)/AVERY_Electrical.jpg)
 
-# COMMUNITY-ONLY PROJECT NOTICE
-License: CC BY-NC-SA 4.0
-
-This repository is licensed under the Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License.
+# LICENSE PROJECT NOTICE
+Unless otherwise specified, original documentation, electrical diagrams, photographs, and other creative materials in this repository are licensed under CC BY 4.0.
