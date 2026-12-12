@@ -11,10 +11,10 @@ Consider this page is an old project breakdown and includes more detailed docume
 
 ![Avery looks smug...](Images/Smug_Side_Eye_23.jpeg)
 
-# Electrical Architecture
+## Electrical Architecture
 The following diagram illustrates AVERY's electrical system:
 
 ![The Brain(s)](Electrical%20Diagram/Block_Diagram%20(File%20Types)/AVERY_Electrical.jpg)
 
-# LICENSE PROJECT NOTICE
+## LICENSE
 Unless otherwise specified, original documentation, electrical diagrams, photographs, and other creative materials in this repository are licensed under CC BY 4.0.
